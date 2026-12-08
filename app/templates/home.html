@@ -1,0 +1,9 @@
+{{template "head" "Home"}}
+<h1>Signed in</h1>
+<p>Hello <strong>{{index .User.Attributes "email"}}</strong>.</p>
+<table>
+  <tr><th>Username</th><td><code>{{.User.Username}}</code></td></tr>
+  {{range $k, $v := .User.Attributes}}<tr><th>{{$k}}</th><td><code>{{$v}}</code></td></tr>{{end}}
+</table>
+<form method="post" action="/logout"><button type="submit">Sign out everywhere</button></form>
+{{template "foot"}}

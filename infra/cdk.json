@@ -1,0 +1,12 @@
+{
+  "app": "npx tsx bin/app.ts",
+  "context": {
+    "region": "eu-west-1",
+    "vpcCidr": "10.20.0.0/22",
+    "onPremCidrs": ["10.0.0.0/16"],
+    "amazonSideAsn": 64512,
+    "zoneName": "internal.example.com",
+    "appHostname": "app.internal.example.com",
+    "certificateArn": "arn:aws:acm:eu-west-1:111111111111:certificate/00000000-0000-0000-0000-000000000000"
+  }
+}

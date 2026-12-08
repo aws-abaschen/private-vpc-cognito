@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+main { max-width: 28rem; margin: 4rem auto; padding: 0 1rem; }
+h1 { font-size: 1.5rem; }
+.note { color: GrayText; font-size: .9rem; }
+.error { color: #b42318; font-weight: 600; }
+form { display: grid; gap: .75rem; margin-top: 1rem; }
+label { display: grid; gap: .25rem; font-size: .9rem; }
+input, button { font: inherit; padding: .5rem .6rem; }
+button { cursor: pointer; }
+table { border-collapse: collapse; width: 100%; font-size: .85rem; }
+th, td { text-align: left; padding: .3rem .4rem; border-bottom: 1px solid #8884; vertical-align: top; }
+td code { word-break: break-all; }
